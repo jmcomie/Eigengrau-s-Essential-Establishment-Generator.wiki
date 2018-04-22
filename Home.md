@@ -4,8 +4,8 @@ I have currently implemented a basic town and three establishments in the genera
 
 Town:
 
-Tavern:
+[Tavern](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/wiki/Tavern)
 
-Blacksmith:
+Blacksmith
 
-Alchemist:
+Alchemist
