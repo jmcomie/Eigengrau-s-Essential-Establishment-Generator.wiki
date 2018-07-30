@@ -7,7 +7,7 @@
 * Dynamic plothooks
 
 ### 1.6
-
+* 5 Room Dungeon Generator
 
 ### Future
 * D3 Map integration
