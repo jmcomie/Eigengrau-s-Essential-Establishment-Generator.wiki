@@ -1,1 +1,0 @@
-The tavern is reasonably well fleshed out. More descriptions for the rooms are needed.
