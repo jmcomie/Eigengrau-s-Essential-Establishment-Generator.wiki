@@ -3,10 +3,10 @@
 * Detailed life history
 * Tooltips
 
-### 1.5
+### 2.1
 * Dynamic plothooks
 
-### 1.6
+### 2.2
 * 5 Room Dungeon Generator
 
 ### Future
