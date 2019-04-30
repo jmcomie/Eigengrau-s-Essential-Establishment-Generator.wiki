@@ -1,1 +1,1 @@
-If you do not wish to be tracked by the Google Analytics tag manager, you'll need to compile the source yourself. Just omit the head content (main.txt), and it will not be loaded.
+If you do not wish to be tracked by the Google Analytics tag manager, you'll need to compile the source yourself. Just omit the analytics from the head content (main.txt), and it will not be loaded.
