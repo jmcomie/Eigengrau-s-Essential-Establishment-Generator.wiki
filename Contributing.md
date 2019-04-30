@@ -9,10 +9,15 @@ The Generator is written as a tool for DMs to use, with the understanding that t
 If adding new arrays of random strings, please provide the context for its use in a comment like so.
 
 > condition: [
+>
 > // The book is...
+>
 > 'worn and tattered.',
+>
 > 'printed upside-down.',
+>
 > 'in good condition, but used. There are handwritten notes in the margins of the pages.'
+>
 > ]
 
  If it is anticipated that its use will only be in one format (i.e. "Equal parts sticky and slimy, the alchemist's shop makes you feel as if you're being watched, and not in a good way."), then strings can include end marks (exclamation marks, full stops, and the like). Otherwise, if it is potentially used in many different ways (The elf's eyes are... ['blue', 'green', 'hazel']), then please omit end marks. 
