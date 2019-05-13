@@ -1,0 +1,1 @@
+Welcome to the wiki for EEG, please check out every page to get a good understanding of the way things work around here and why!
