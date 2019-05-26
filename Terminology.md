@@ -7,7 +7,7 @@ The Generator is the application. This is to be used when referring to behind-th
 The Output is the User facing part of the Generator, which is populated by the data provided by the Generator. It is static, and is only changed when the User does something, typically by prompting a Scenario, or creating something (like an NPC, or another tavern). The Output is intended to be a tool for the User, rather than something that replaces the User; the User must be able to omit any parts of the Output as they please, without it breaking the game.
 
 ## User
-The User is the person that accesses the [live build](eigengrausgenerator.com) and reads out text to players. We do **not** call them the Dungeon Master, DM, Game Master, or any other variation.
+The User is the person that accesses the live build, makes rulings, and reads out text to players. We do **not** call them the Dungeon Master, DM, Game Master, or any other variation.
 
 ## Players
 The Players are an indeterminate amount of people that interact with the User; they are **not** PCs, Gamers, or any other variation.
