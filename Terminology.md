@@ -13,7 +13,7 @@ The User is the person that accesses the [live build](eigengrausgenerator.com) a
 The Players are an indeterminate amount of people that interact with the User; they are **not** PCs, Gamers, or any other variation.
 
 ## Game
-The Game (which you just lost) is the environment in which the User interacts with their Players. Through the User, the Output augments the Game, but does not replace or hold precedence over the Game. It is important to respect the User's right to balance their Game to their own tastes; no magic _+2 Swords of Instakill_ should be handed out without the User instigating it.
+The Game (which you just lost) is the environment in which the User interacts with their Players. Through the User, the Output augments the Game, but does not replace or hold precedence over the Game. The Game is **not** referred to as Dungeons and Dragons, Pathfinder, or any other trademark. It is important to respect the User's right to balance their Game to their own tastes; no magic _+2 Swords of Instakill_ should be handed out without the User instigating it.
 
 ## NPC
 NPCs are Non-Player Characters; all of the 'people' in the Generator are NPCs.
