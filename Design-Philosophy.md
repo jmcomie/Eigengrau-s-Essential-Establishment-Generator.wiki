@@ -21,6 +21,7 @@ The Generator is a tool for the DM to automate many of the dull parts of world-b
 The Generator is purely a tool that a DM can use. It should not be used as a replacement for a brain, and is merely used to offload the gruntwork of street names, taverns, and other common fantasy tropes to give DMs more time for actual creative work.
 
 * The DM's word is law, and all aspects of the Generator should be written in such a way that the DM can omit the detail without impact.
+* The Generator excels at "little" creative moments; facets of towns that are unique and unexpected, that a Player would mistake for being pre-determined and created by the DM. "Big" creative things (like plot) should be left to the DM.
 
 ## Squash bugs, not creativity
 * It is okay to omit details. 
