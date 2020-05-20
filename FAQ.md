@@ -42,3 +42,5 @@ Lots and lots of writing, and a concerted effort by the community. Maybe a bunch
 
 Sorry about that! Occasionally text is contributed without the author's knowledge. Please raise an issue and we will rectify it immediately.
 
+> I don't like being tracked. Can I use this without Google tracking me?
+Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]]
