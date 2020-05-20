@@ -10,6 +10,8 @@ Find out how to get started [[Contributing]], then [[compile the generator|Compi
 ## [[Design Philosophy]]
 For adding new features, please refer to the [[Design Philosophy]] page to ensure that it fits with our philosophy. [My inspiration sources](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/wiki/Inspiration---Sources) may be of some use.
 
+[[Credits]]
+
 ## External Links
 [Discord](https://discord.gg/A543VC5)
 
