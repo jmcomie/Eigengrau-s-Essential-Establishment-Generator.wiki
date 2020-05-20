@@ -1,4 +1,4 @@
-This is an incomplete list of the terms that are used both in the generator, and on GitHub. Its purpose is to clarify meaning, and reduce confusion.
+This is an incomplete list of the terms that are used both in the generator, and on GitHub. Its purpose is to clarify meaning, and reduce confusion when discussing aspects of the generator, or when filing bug reports.
 
 ## Generator
 The Generator is the application. This is to be used when referring to behind-the-scenes things, such as the Generator's internal logic, and the way things are handled.
