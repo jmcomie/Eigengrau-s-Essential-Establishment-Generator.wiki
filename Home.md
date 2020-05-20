@@ -1,1 +1,22 @@
-Welcome to the wiki for EEG, please check out every page to get a good understanding of the way things work around here and why!
+Welcome to the wiki for EEEG, please check out every page to get a good understanding of the way things work around here and why!
+
+
+# [[FAQ]]
+For all of your most Frequently Asked Questions, please refer to the FAQ.
+
+# [[Contributing]]
+Find out how to get started [[Contributing]], then [[compile the generator|Compiling the Generator]]. In any [issues](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues) you raise, please refer to our [[terminology|Terminology]] dictionary.
+
+## [[Design Philosophy]]
+For adding new features, please refer to the [[Design Philosophy]] page to ensure that it fits with our philosophy. [[Inspiration Sources]] may be of some use.
+
+## External Links
+[Discord](https://discord.gg/A543VC5)
+
+[Subreddit](https://www.reddit.com/r/EigengrausGenerator)
+
+[Patreon](https://www.patreon.com/eigengrausgenerator)
+
+[GitHub Sponsor](https://github.com/sponsors/ryceg)
+
+[Ko-Fi](ko-fi.com/eigengrausgenerator)
