@@ -8,7 +8,7 @@ For all of your most Frequently Asked Questions, please refer to the FAQ.
 Find out how to get started [[Contributing]], then [[compile the generator|Compiling the Generator]]. In any [issues](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues) you raise, please refer to our [[terminology|Terminology]] dictionary.
 
 ## [[Design Philosophy]]
-For adding new features, please refer to the [[Design Philosophy]] page to ensure that it fits with our philosophy. [[Inspiration Sources]] may be of some use.
+For adding new features, please refer to the [[Design Philosophy]] page to ensure that it fits with our philosophy. [My inspiration sources](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/wiki/Inspiration---Sources) may be of some use.
 
 ## External Links
 [Discord](https://discord.gg/A543VC5)
