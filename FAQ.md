@@ -19,6 +19,7 @@ Nothing. The core features of Eigengrau's Generator will always be free (nothing
 By the love of my [Patreon](https://www.patreon.com/eigengrausgenerator) supporters. This is a passion project, primarily. It's okay if it doesn't make a buttload of money.
 
 > Shut up and take my money?
+
 [Patreon](https://www.patreon.com/eigengrausgenerator), [GitHub](https://github.com/sponsors/ryceg), [Ko-Fi](ko-fi.com/eigengrausgenerator).
 
 > Where's the login?
