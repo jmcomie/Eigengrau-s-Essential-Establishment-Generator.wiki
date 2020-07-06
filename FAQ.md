@@ -1,51 +1,55 @@
-> How do I play this?
+## How do I play this?
 
 You don't play it. This is a tool for DMs to use in roleplaying games such as Dungeons and Dragons, and Pathfinder.
 
-> Where are the statblocks?
+## Where are the statblocks?
 
 This is a roleplaying tool. We leave the nitty gritty to the DM, so this can be as system-agnostic as possible.
 
-> What is this made with?
+## What is this made with?
 
 It is built with [Twine](https://twinery.org/), an open-source tool for telling interactive, nonlinear stories.
 
-> How much does it cost?
+## How much does it cost?
 
 Nothing. The core features of Eigengrau's Generator will always be free (nothing will be behind a paywall forever, though certain features may be released early to those that financially support the generator).
 
-> How is it supported, then?
+## How is it supported, then?
 
 By the love of my [Patreon](https://www.patreon.com/eigengrausgenerator) supporters. This is a passion project, primarily. It's okay if it doesn't make a buttload of money.
 
-> Shut up and take my money?
+## Shut up and take my money?
 
 [Patreon](https://www.patreon.com/eigengrausgenerator), [GitHub](https://github.com/sponsors/ryceg), [Ko-Fi](ko-fi.com/eigengrausgenerator).
 
-> Where's the login?
+## Where's the login?
 
 There is no log in. We do not need any data from you to start.
 
-> Where's the back button?
+## People keep talking about seeds. What is a seed?
+
+The seed is the bit after https://eigengrausgenerator.com/, usually in the form of **#adjectiveadjectiveanimal**. It's taken and turned into numbers, which generate the town- This ensures that you always get the same town when you put in the same url. 
+
+## Where's the back button?
 
 Unfortunately, due to software limitations, browser back-button support is not possible. Believe me, we want it as badly as you.
 
-> What's with the weird animals at the end of the URL?
+## What's with the weird animals at the end of the URL?
 
 We stole that from [gfycat](https://gfycat.com/). It's the seed that we use to generate the world.
 
-> Are there multiple towns?
+## Are there multiple towns?
 
 Not at the moment, but you can save to disk to keep a town if you want to roll up another!
 
-> How is there so much stuff in it?
+## How is there so much stuff in it?
 
 Lots and lots of writing, and a concerted effort by the community. Maybe a bunch of stuff off Reddit, too. 
 
-> My writing is on here?
+## My writing is on here?
 
 Sorry about that! Occasionally text is contributed without the author's knowledge. Please raise an issue and we will rectify it immediately.
 
-> I don't like being tracked. Can I use this without Google tracking me?
+## I don't like being tracked. Can I use this without Google tracking me?
 
 Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]]
