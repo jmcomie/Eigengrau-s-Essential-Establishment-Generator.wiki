@@ -1,4 +1,4 @@
-Lead developer: [Rhys Gray](https://www.reddit.com/u/rcgy)
+Lead developer: [Rhys](https://www.reddit.com/u/rcgy)
 
 Additional contributions by:
 * WishingOnAWendy
@@ -8,10 +8,11 @@ Additional contributions by:
 * monsagri
 * Zer0-Ark
 * ever-3W
+* /u/NeurotoxicNihilist for his incredible [Compendium of Magic Herbs](https://docs.google.com/spreadsheets/d/1RJ5DnhTBolAyLZXP0xNxfSjwrwXcUaepiPaWJcZq0UI/edit#gid=219479891)
 * Chapel (through his SugarCube macros)
 * Scott Turner (of [Dragons Abound](https://heredragonsabound.blogspot.com/) for his language drift RegExp)
 
-Many thanks to TheMadExile, Akjosch, Chapel, and the good folks over in the Twine Discord server for their patience and support.
+Many thanks to TheMadExile, Akjosch, Chapel, and the good folks over in the Twine Discord server for their patience and support while I was learning to code.
 
 ### Patreon Supporters
 
