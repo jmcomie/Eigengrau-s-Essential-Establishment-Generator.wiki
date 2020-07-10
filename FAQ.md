@@ -53,3 +53,7 @@ Sorry about that! Occasionally text is contributed without the author's knowledg
 ## I don't like being tracked. Can I use this without Google tracking me?
 
 Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]]
+
+## I want to build something new using your code.
+
+Okay, great! We would ask that you think long and hard about whether you actually need to create a _new_ project, or if what you're planning is something that can be integrated into the existing project. The Generator is licensed under GPL 3.0, an 'infectious' license, which means that if you plan on using any part of it, **your project must be under the same license. Non negotiable.**
