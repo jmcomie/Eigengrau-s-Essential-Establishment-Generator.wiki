@@ -54,6 +54,14 @@ Sorry about that! Occasionally text is contributed without the author's knowledg
 
 Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]]
 
+## Have you heard of Watabou's City Generator / Azgaar's Map Generator? You should _____!
+
+We know and love *both* of those! And pretty much every other generator used for RPGs, unless it's one that's very new. We are always open to collaborating with others, but have deliberately omitted any feature-duplication; Watabou and Azgaar have damn near perfected their respective forms, and we see little benefit in trying to cram everything into one. Our main interest is in cross-platform compatibility.
+
+## Have you got an API?
+
+No. Not yet, at least; we're very keen to open up the generator to API requests, but that involves a rather significant re-jigging of things.
+
 ## I want to build something new using your code.
 
 Okay, great! We would ask that you think long and hard about whether you actually need to create a _new_ project, or if what you're planning is something that can be integrated into the existing project. The Generator is licensed under GPL 3.0, an 'infectious' license, which means that if you plan on using any part of it, **your project must be under the same license. Non negotiable.**
