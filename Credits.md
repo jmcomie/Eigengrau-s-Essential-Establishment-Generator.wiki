@@ -1,5 +1,7 @@
 Lead developer: [Rhys](https://www.reddit.com/u/rcgy)
 
+Artist: [Juho Huttunen](https://www.artstation.com/northernhermit)
+
 Additional contributions by:
 * WishingOnAWendy
 * glinkis
