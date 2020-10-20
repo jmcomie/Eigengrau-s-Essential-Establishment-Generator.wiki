@@ -10,6 +10,9 @@ Find out how to get started [[Contributing]], then [[compile the generator|Compi
 ## [[Design Philosophy]]
 For adding new features, please refer to the [[Design Philosophy]] page to ensure that it fits with our philosophy. [My inspiration sources](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/wiki/Inspiration---Sources) may be of some use.
 
+## [[Game Design Document]]
+For how the application is actually designed, refer to the [[Game Design Document]].
+
 [[Credits]]
 
 ## External Links
