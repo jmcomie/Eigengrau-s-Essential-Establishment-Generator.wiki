@@ -1,8 +1,12 @@
 If you are not interested/proficient in writing code, that's alright! There are plenty of arrays and places where we need *writers*, a list of which is accessible [here]([Writing Tasks](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues?q=is%3Aissue+is%3Aopen+label%3AWriting)).
 
+The **easiest way** to contribute to the Generator is to fill the [Hivemind Creativity channels on our Discord server](https://discord.gg/XgM6CaAwcG); these are simple prompts, that only require a sentence or so per entry. We do the rest of the work!
+
 ## Grammar of the Generator
 
 I am Australian. I use Australian English. Colour, not color. Please respect this, for the internal consistency of the tool.
+
+## Data Types
 
 ### Arrays
 If adding new arrays of random strings, please provide the context for its use in a comment like so.
