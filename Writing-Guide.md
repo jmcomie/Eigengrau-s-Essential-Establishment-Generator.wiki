@@ -1,6 +1,6 @@
-If you are not interested/proficient in writing code, that's alright! There are plenty of arrays and places where we need *writers*, a list of which is accessible [here]([Writing Tasks](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues?q=is%3Aissue+is%3Aopen+label%3AWriting)).
+If you are not interested/proficient in writing code, that's alright! There are plenty of arrays and places where we need *writers*, a list of which is accessible [here](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues?q=is%3Aissue+is%3Aopen+label%3AWriting).
 
-The **easiest way** to contribute to the Generator is to fill the [Hivemind Creativity channels on our Discord server](https://discord.gg/XgM6CaAwcG); these are simple prompts, that only require a sentence or so per entry. We do the rest of the work!
+The **easiest way** to contribute to the Generator is to fill the prompts in the [Hivemind Creativity channels on our Discord server](https://discord.gg/XgM6CaAwcG); these are simple prompts, that only require a sentence or so per entry. We do the rest of the work!
 
 ## Grammar of the Generator
 
