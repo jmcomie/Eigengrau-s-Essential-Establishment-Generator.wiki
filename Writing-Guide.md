@@ -1,6 +1,3 @@
-
-# Writing Guide
-
 If you are not interested/proficient in writing code, that's alright! There are plenty of arrays and places where we need *writers*, a list of which is accessible [here]([Writing Tasks](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues?q=is%3Aissue+is%3Aopen+label%3AWriting)).
 
 ## Grammar of the Generator
