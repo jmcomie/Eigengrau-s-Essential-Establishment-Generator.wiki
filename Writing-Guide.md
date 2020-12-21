@@ -22,11 +22,12 @@ condition: [
 
  If it is anticipated that its use will only be in one format (i.e. "Equal parts sticky and slimy, the alchemist's shop makes you feel as if you're being watched, and not in a good way."), then strings can include end marks (exclamation marks, full stops, and the like). Otherwise, if it is potentially used in many different ways (The elf's eyes are... ['blue', 'green', 'hazel']), then please omit end marks. 
 
-### Roll Tables 
-Roll Tables are used in many different places, and are used in conjunction with a corresponding "roll", which is from 1-100. They are structured as an array of arrays, with the value being the first item in the array, and the descriptions being the second (and sometimes third, though you shouldn't worry about that). Roll tables look like this;
+### Threshold Tables 
+Threshold Tables are used in many different places, and are used in conjunction with a corresponding "roll", which is from 1-100. They are structured as an array of arrays, with the value being the first item in the array, and the descriptions being the second (and sometimes third, though you shouldn't worry about that). Roll tables look like this;
 
 ```
 rolls: [
+      /** @example `The room is ______` */
       [95, 'kingly'],
       [80, 'aristocratic'],
       [70, 'wealthy'],
@@ -38,7 +39,7 @@ rolls: [
 ]
 ```
 
-You can safely add to roll tables without fear of breaking anything!
+You can safely add to threshold tables without fear of breaking anything!
 
 ### Vignettes 
 
@@ -48,4 +49,4 @@ Example of a vignette is bolded below, demonstrating how they fit into setting t
 
 > This tactically sized citadel was built by an ambitious lady a few decades ago, and is perfectly maintained; upkeep has been fastidious. **As you approach, a hint of brine and seaweed is carried by the wind to your nose.** The citadel is known for never falling in a siege, and is worth defending because the tactical advantage of its position by the sea is incredibly important.
 
-Existing arrays of vignettes can be added to freely.
+Existing arrays of vignettes can be added to freely- search for `vignette` and you'll find them.
