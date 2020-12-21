@@ -13,7 +13,7 @@ If adding new arrays of random strings, please provide the context for its use i
 
 ```
 condition: [
-// The book is ____
+/** @example `The book is ______` */
 'worn and tattered.',
 'printed upside-down.',
 'in good condition, but used. There are handwritten notes in the margins of the pages.'
