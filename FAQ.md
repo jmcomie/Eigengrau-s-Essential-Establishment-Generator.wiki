@@ -16,7 +16,7 @@ Nothing. The core features of Eigengrau's Generator will always be free (nothing
 
 ## How is it supported, then?
 
-By the love of my [Patreon](https://www.patreon.com/eigengrausgenerator) supporters. This is a passion project, primarily. It's okay if it doesn't make a buttload of money.
+By the love of my [Patreon](https://www.patreon.com/join/eigengrausgenerator?) supporters. This is a passion project, primarily. It's okay if it doesn't make a buttload of money. I mean, that would be nice.
 
 ## Shut up and take my money?
 
@@ -52,7 +52,7 @@ Sorry about that! Occasionally text is contributed without the author's knowledg
 
 ## I don't like being tracked. Can I use this without Google tracking me?
 
-Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]]
+Absolutely. You can download and run a local copy and [[disable telemetry|Disabling Telemetry]] or click Disable Analytics in the settings.
 
 ## Have you heard of Watabou's City Generator / Azgaar's Map Generator? You should _____!
 
@@ -62,6 +62,16 @@ We know and love *both* of those! And pretty much every other generator used for
 
 No. Not yet, at least; we're very keen to open up the generator to API requests, but that involves a rather significant re-jigging of things.
 
+## Is there a sci-fi version? 
+
+No. This is for fantasy, and is built out of a novel's worth of hand-written text with fantasy settings in mind.
+
+## Why do I need to give exact steps to reproduce a bug?
+
+You might think that the bug is very obvious, but you're only looking at the one generated town at a time. We are dealing with thousands of towns, and there might be multiple points where a bug can creep in. We need exact steps to reproduce the bug because it helps us find where along the chain it has broken down. While it might take you an extra twenty seconds to write up the exact steps, we deal with _all_ of the bugs- multiply the time spent writing those extra steps by the number of issues currently open, and you'll see that it can be quite a time drain on us to find the bug, which means less time spent fixing the bugs.
+
+We don't mean to be rude by closing your issue and telling you that we'll reopen if you provide exact steps- it's simply a matter of scale, and we appreciate that you took the time to report a bug- just make sure it's a usable report!
+
 ## I want to build something new using your code.
 
-Okay, great! We would ask that you think long and hard about whether you actually need to create a _new_ project, or if what you're planning is something that can be integrated into the existing project. The Generator is licensed under GPL 3.0, an 'infectious' license, which means that if you plan on using any part of it, **your project must be under the same license. Non negotiable.**
+Okay, great! We would ask that you think long and hard about whether you actually need to create a _new_ project, or if what you're planning is something that can be integrated into the existing project.
