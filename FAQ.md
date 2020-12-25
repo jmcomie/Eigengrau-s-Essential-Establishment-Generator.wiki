@@ -66,6 +66,10 @@ No. Not yet, at least; we're very keen to open up the generator to API requests,
 
 No. This is for fantasy, and is built out of a novel's worth of hand-written text with fantasy settings in mind.
 
+## Are you going to translate this into ________?
+
+No. For the same reasons that the generator will not support sci-fi, other languages are not feasible due to the sheer amount of text that is in the generator, which is built with English in mind- the generator's data is all context-free, and thus has been built specifically to accomodate the English structure.
+
 ## Why do I need to give exact steps to reproduce a bug?
 
 You might think that the bug is very obvious, but you're only looking at the one generated town at a time. We are dealing with thousands of towns, and there might be multiple points where a bug can creep in. We need exact steps to reproduce the bug because it helps us find where along the chain it has broken down. While it might take you an extra twenty seconds to write up the exact steps, we deal with _all_ of the bugs- multiply the time spent writing those extra steps by the number of issues currently open, and you'll see that it can be quite a time drain on us to find the bug, which means less time spent fixing the bugs.
