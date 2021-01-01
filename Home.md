@@ -7,8 +7,8 @@ For all of your most Frequently Asked Questions, please refer to the FAQ.
 # [[Contributing]]
 Find out how to get started [[Contributing]], then [[compile the generator|Compiling the Generator]]. In any [issues](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues) you raise, please refer to our [[terminology|Terminology]] dictionary.
 
-## [[Writing Guide]]
-If you are just looking to add text, and not get your hands dirty with code, refer to the [[writing guide|Writing Guide]]
+## [[Template Guide]]
+If you are just looking to add text, and not get your hands dirty with code, refer to the [[template guide|Template Guide]]
 
 ## [[Design Guide for New Features]]
 For adding new features, please refer to the [[Design Guide|Design Guide for New Features]] page to ensure that it fits with our philosophy. [My inspiration sources](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/wiki/Inspiration---Sources) may be of some use.
