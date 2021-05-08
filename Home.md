@@ -5,7 +5,7 @@ Welcome to the wiki for EEEG, please check out every page to get a good understa
 For all of your most Frequently Asked Questions, please refer to the FAQ.
 
 # [[Contributing]]
-Find out how to get started [[Contributing]], then [[compile the generator|Compiling the Generator]]. In any [issues](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues) you raise, please refer to our [[terminology|Terminology]] dictionary.
+Find out how to get started [[Contributing]], then [[install the generator|Installing the Generator]]. In any [issues](https://github.com/ryceg/Eigengrau-s-Essential-Establishment-Generator/issues) you raise, please refer to our [[terminology|Terminology]] dictionary.
 
 ## [[Template Guide]]
 If you are just looking to add text, and not get your hands dirty with code, refer to the [[template guide|Template Guide]]
